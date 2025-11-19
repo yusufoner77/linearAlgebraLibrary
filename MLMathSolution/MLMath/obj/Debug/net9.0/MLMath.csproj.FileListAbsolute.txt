@@ -1,0 +1,15 @@
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/bin/Debug/net9.0/MLMath
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/bin/Debug/net9.0/MLMath.deps.json
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/bin/Debug/net9.0/MLMath.runtimeconfig.json
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/bin/Debug/net9.0/MLMath.dll
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/bin/Debug/net9.0/MLMath.pdb
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/MLMath.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/MLMath.AssemblyInfoInputs.cache
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/MLMath.AssemblyInfo.cs
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/MLMath.csproj.CoreCompileInputs.cache
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/MLMath.sourcelink.json
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/MLMath.dll
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/refint/MLMath.dll
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/MLMath.pdb
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/MLMath.genruntimeconfig.cache
+/Users/yusuf/Projects/assignment-1-linear-algebra-library-yusufoner77/MLMathSolution/MLMath/obj/Debug/net9.0/ref/MLMath.dll

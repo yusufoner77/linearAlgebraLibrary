@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MLMath.Tests", "MLMath.Tests\MLMath.Tests.csproj", "{746F34A7-98CD-4123-AD2F-0F48D9DF8EC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MLMath", "MLMath\MLMath.csproj", "{51CA3178-B78B-4ED0-9D0E-FECC427D126D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{746F34A7-98CD-4123-AD2F-0F48D9DF8EC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{746F34A7-98CD-4123-AD2F-0F48D9DF8EC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{746F34A7-98CD-4123-AD2F-0F48D9DF8EC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{746F34A7-98CD-4123-AD2F-0F48D9DF8EC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51CA3178-B78B-4ED0-9D0E-FECC427D126D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51CA3178-B78B-4ED0-9D0E-FECC427D126D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51CA3178-B78B-4ED0-9D0E-FECC427D126D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51CA3178-B78B-4ED0-9D0E-FECC427D126D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

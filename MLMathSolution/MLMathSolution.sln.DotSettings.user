@@ -1,0 +1,15 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=59dfb46c_002D01a8_002D4bb9_002Db638_002D666d7d512018/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="AdditionSubtractionTest" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.VectorTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.MatrixTests.MultiplyTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.MatrixTests.MatVecTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.MatrixTests.IdentityTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.MatrixTests.TransposeTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.MatrixTests.NegativeEdgeTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.StatsTests.MeanTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.StatsTests.StandardDeviationTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.StatsTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::746F34A7-98CD-4123-AD2F-0F48D9DF8EC2::net9.0::MLMathSolution.MatrixTests&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
